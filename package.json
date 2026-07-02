@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-rabbitmq-demo",
+  "version": "1.0.0",
+  "description": "nodejs rabbitmq demo",
+  "homepage": "https://github.com/aniketxz/RabbitMQ#readme",
+  "bugs": {
+    "url": "https://github.com/aniketxz/RabbitMQ/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aniketxz/RabbitMQ.git"
+  },
+  "license": "ISC",
+  "author": "aniketxz",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "publisher": "node src/publisher.js",
+    "consumer": "node src/consumer.js"
+  },
+  "dependencies": {
+    "@cloudamqp/amqp-client": "^4.0.0",
+    "dotenv": "^17.4.2"
+  }
+}
